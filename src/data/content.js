@@ -12,7 +12,7 @@ export const profile = {
   // Short line under your name in the big header.
   tagline: 'Hi!',
   intro:
-    "I'm Hannah, a student at UNC Chapel Hill studying Economics and Neuroscience." +
+    "I'm Hannah, a student at UNC Chapel Hill studying Economics and Neuroscience. " +
     "I'm a novice programmer, intrigued by data, with some analytical experience under my belt. This site collects what I build while I learn.",
   location: 'Chapel Hill, NC',
   email: 'haxu@unc.edu',
