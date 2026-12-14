@@ -1,14 +1,14 @@
 # Portfolio
 
-My personal website: who I am, what I'm building, and what each project taught me.
-I'm an economics student learning to work with data, and this site is where that work lives.
+My personal portfolio (a work in progress). 
+I'm a UNC undergraduate learning to work with data. Here is some of my work :-)
 
 **Live site:** https://hannahvxu.github.io/portfolio/
 
 ## Built with
 
 - **React + Vite**: the site is a set of small React components (`src/components`)
-- **Plain CSS** with custom properties for theming, light/dark mode and scroll animations
+- **CSS** with custom properties for theming, light/dark mode and scroll animations
 - **GitHub Actions**: every push to `main` builds the site and deploys it to GitHub Pages
 
 All of the text on the site comes from one file, [`src/data/content.js`](src/data/content.js),
