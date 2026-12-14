@@ -8,17 +8,17 @@
 // ─────────────────────────────────────────────────────────────
 
 export const profile = {
-  name: 'Hannah [Last name]',
+  name: 'Hannah Xu',
   // Short line under your name in the big header.
   tagline: 'Economics student turning data into stories.',
   intro:
-    "I'm studying economics at [University], and I like questions you can answer with data: " +
+    "I'm studying economics at UNC Chapel Hill, and I like questions you can answer with data: " +
     'what moves prices, who benefits from a policy, and why. This site collects what I build while I learn.',
-  location: '[City, State]',
-  email: '[you@example.com]',
+  location: 'Chapel Hill, NC',
+  email: 'haxu[at]unc[dot]edu',
   links: [
     { label: 'GitHub', href: 'https://github.com/hannahvxu' },
-    { label: 'LinkedIn', href: 'https://www.linkedin.com/in/[your-handle]' },
+    { label: 'LinkedIn', href: 'https://www.linkedin.com/in/hannahvxu' },
     { label: 'Résumé (PDF)', href: './resume.pdf' },
   ],
 }
