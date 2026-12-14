@@ -10,12 +10,12 @@
 export const profile = {
   name: 'Hannah Xu',
   // Short line under your name in the big header.
-  tagline: 'Economics student turning data into stories.',
+  tagline: 'Hi!',
   intro:
-    "I'm studying economics at UNC Chapel Hill, and I like questions you can answer with data: " +
-    'what moves prices, who benefits from a policy, and why. This site collects what I build while I learn.',
+    "I'm Hannah, a student at UNC Chapel Hill studying Economics and Neuroscience." +
+    "I'm a novice programmer, intrigued by data, with some analytical experience under my belt. This site collects what I build while I learn.",
   location: 'Chapel Hill, NC',
-  email: 'haxu[at]unc[dot]edu',
+  email: 'haxu@unc.edu',
   links: [
     { label: 'GitHub', href: 'https://github.com/hannahvxu' },
     { label: 'LinkedIn', href: 'https://www.linkedin.com/in/hannahvxu' },
