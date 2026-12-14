@@ -52,11 +52,11 @@ export const projects = [
     links: [],
   },
   {
-    title: '[Your next project]',
-    year: '2027',
+    title: 'Test project',
+    year: '2026',
     status: 'planned',
-    summary: '[One or two sentences: the question, the data, and what you found.]',
-    learned: ['[Skill]', '[Skill]'],
+    summary: 'testing i can add a card',
+    learned: ['Editing code'],
     links: [],
   },
 ]
