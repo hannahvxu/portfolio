@@ -9,13 +9,13 @@ export default function Contact({ profile }) {
       <Reveal className="contact">
         <p className="contact__line">
           Open to internships in economics, policy and data.{' '}
-          <span className="scribble">let's correlate →</span>
+          <span className="scribble">say hi →</span>
           <br />
           <a href={`mailto:${profile.email}`}>{profile.email}</a>
         </p>
       </Reveal>
       <footer className="footer mono">
-        <span>Source: {profile.name} ({year}). Not seasonally adjusted.</span>
+        <span>Source: {profile.name} ({year}). Keep climbing.</span>
         <a href="#top">back to top ↑</a>
       </footer>
     </Section>

@@ -1,17 +1,14 @@
-import HeroChart from './HeroChart'
+import Mountains from './Mountains'
 
 export default function Hero({ profile }) {
   return (
     <section className="hero" id="top">
+      <Mountains />
       <div className="hero__text">
         <p className="mono hero__in" style={{ animationDelay: '0ms' }}>
-          ● {profile.location}
+          ▲ {profile.location}
         </p>
-        <h1 className="hero__in" style={{ animationDelay: '120ms' }}>
-          {profile.name.split(' ').map((word, i) => (
-            <span key={i} className={i === 1 ? 'hl' : ''}>{word} </span>
-          ))}
-        </h1>
+        <h1 className="hero__in" style={{ animationDelay: '120ms' }}>{profile.name}</h1>
         <p className="hero__tagline scribble hero__in" style={{ animationDelay: '240ms' }}>
           {profile.tagline}
         </p>
@@ -26,7 +23,6 @@ export default function Hero({ profile }) {
           ))}
         </div>
       </div>
-      <HeroChart />
     </section>
   )
 }

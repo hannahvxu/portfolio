@@ -4,7 +4,7 @@ import Sparkline from './Sparkline'
 
 export default function Projects({ projects }) {
   return (
-    <Section id="projects" number="02" title="Projects" note="things I made ↓">
+    <Section id="projects" number="02" title="Projects" note="the trail so far">
       <div className="projects">
         {projects.map((p, i) => (
           <Reveal as="article" key={p.title} delay={i * 90} className="card">

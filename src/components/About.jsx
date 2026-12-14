@@ -26,7 +26,7 @@ export default function About({ paragraphs, skills }) {
               </li>
             ))}
           </ul>
-          <p className="mono source">Source: me, self-reported. Trending up.</p>
+          <p className="mono source">Self-reported. Still climbing.</p>
         </Reveal>
       </div>
     </Section>

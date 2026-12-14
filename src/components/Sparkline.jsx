@@ -21,6 +21,7 @@ export default function Sparkline({ seed, className = '' }) {
   return (
     <svg className={`spark ${className}`} viewBox="-4 0 248 44" aria-hidden>
       {/* pathLength="1" lets CSS animate the line from 0% to 100% drawn */}
+      <path d={`${d} L240,44 L0,44 Z`} className="spark__area" />
       <path d={d} pathLength="1" className="spark__line" />
       <circle cx={lx} cy={ly} r="3" className="spark__dot" />
     </svg>
